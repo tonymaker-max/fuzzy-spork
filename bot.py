@@ -36,9 +36,9 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # ♡ Add your Telegram bot token and private password below.
-TOKEN = os.environ.get("9253645973:AAFHaCn69NKAT93NBwrkDbLgbLYocawWzFY", "").strip()
-OWNER_ID = int(os.environ.get("8815643666", "0"))
-PASSWORD = os.environ.get("デーヴァ パパ", "")
+TOKEN = os.environ.get("BOT_TOKEN", "").strip()
+OWNER_ID = int(os.environ.get("OWNER_ID", "0"))
+PASSWORD = os.environ.get("BOT_PASSWORD", "")
 MENU_MEDIA_FILE = "menu_media.json"
 
 # ♡ Encoded DEVA × DEVI watermark; decoded at runtime.
